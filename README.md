@@ -66,10 +66,10 @@ The final dashboard consists of **three interactive pages** that allow users to 
 
 ## 🔗 Project Resources
 📁 **Google Drive Folder:**  
-(Add your Drive link here)
+https://drive.google.com/drive/folders/1CsUFNbxXIjLsrWqUySLLX0QG9R9vhbUz?usp=drive_link
 
 💻 **GitHub Repository:**  
-(Add your GitHub link here)
+https://github.com/Rohannaik06/Retail-Sales-Analytics-PowerBI
 
 ---
 
