@@ -54,7 +54,6 @@ The repository contains the following files:
 
 - `Retail_Sales_Dashboard.pbix` → Power BI Dashboard File  
 - `Retail_Sales_Dataset.csv` → Dataset used for analysis  
-- `Retail_Sales_PowerBI_Presentation.pptx` → Project Presentation  
 - Dashboard Screenshots  
 
 ---
